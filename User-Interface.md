@@ -1,0 +1,1 @@
+You can find the interface mockups <a href="https://whimsical.com/qr-code-game-WLFm5Djf2m3Ua9a6LVkgkJ@7YNFXnKbYhrtEDHbnmiKX">here</a>.
