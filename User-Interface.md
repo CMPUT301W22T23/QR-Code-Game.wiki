@@ -1,4 +1,4 @@
-Here is the link to open our interface uploaded to git: <a href="https://github.com/CMPUT301W22T23/QR-Code-Game/raw/main/doc/ui_qr.png" target="_blank"> HERE </a> 
+Here is the link to open our interface uploaded to git: <a href="https://github.com/CMPUT301W22T23/QR-Code-Game/blob/main/doc/ui_qr.png" target="_blank"> HERE </a> 
 
 Download it for better clarity!
 
