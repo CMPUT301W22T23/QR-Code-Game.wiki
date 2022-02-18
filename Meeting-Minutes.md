@@ -6,4 +6,6 @@
 3. Shaishav
 4. TA
 
+## Discussion
+
 * Malhar and Shaishav discuss how to fetch location in main activity
