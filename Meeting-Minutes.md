@@ -4,3 +4,6 @@
 1. Moxil
 2. Harsh
 3. Shaishav
+4. TA
+
+* Malhar and Shaishav discuss how to fetch location in main activity
