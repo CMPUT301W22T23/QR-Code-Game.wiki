@@ -40,3 +40,4 @@
 * Moxil will address TA feedback.
 * Everyone will add what they worked on to the UML diagram for half-way checkpoint.
 * Everyone will add proper comments and Javadocs to the code they worked on.
+* Test cases will be addressed in the next meeting.
