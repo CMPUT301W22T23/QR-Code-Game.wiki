@@ -11,7 +11,12 @@
 
 # Feb 17, 2022 (6:00 PM) on Google Meet
 
-*
-*
-*
-*
+## Discussion
+* Created file structure of app on android studio as a group.
+* Shaishav and Malhar discussed location technicals.
+* Collectively agreed on firebase collection/document/field structure for storing user data.
+## Tasks
+* Shaishav assigned location, main page, and camera.
+* Moxil assigned QR Code to score algorithm, user sign up, user QR code view.
+* Harsh and Smit assigned admin functionality.
+* Siva and Malhar assigned map functionality.
