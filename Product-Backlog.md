@@ -10,7 +10,7 @@
 |5| Player --  see my total score.                                                                                     | 1            | M  | Yes |
 |6| Player --  see total QR codes I scanned.                                                                           | 1            | L      | Yes |
 |7| Player --  see other players’ profiles.                                                                            | 3            | L        | Yes |
-|8| Scan QR codes and record a photo of the location or object, and the geolocation of the location or object.           | 3            | H        | Yes |
+|8| Player --  scan QR codes and record a photo of the location or object, and the geolocation of the location or object.           | 3            | H        | Yes |
 |9| Player --  have the option to comment on QR codes.                                                                 | 3            | L        | Yes |
 |10| Player --  browse my QR codes.                                                                                     | 2            | M        | Yes |
 |11| Player --  browse other players’ QR codes.                                                                         | 2            | L        | Yes |
