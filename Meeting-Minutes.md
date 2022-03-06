@@ -1,11 +1,6 @@
-# Meet on Feb 17, 2022
+# Feb 10, 2022 (6:00 PM) on Google Meet
 
-## Attendance
-1. Moxil
-2. Harsh
-3. Shaishav
-4. TA
-
-## Discussion
-
-* Malhar and Shaishav discuss how to fetch location in main activity
+* Moxil assigned the role of tracking progress in meetings
+* Smit assigned to make the backlog for part 1 assignment.
+* Shaishav, Malhar, and Sivachow assigned to make user stories for part 1 assignment.
+* Moxil and Harsh assigned to make CRC cards for part 1 assignment.
