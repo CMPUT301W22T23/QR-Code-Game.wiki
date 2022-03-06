@@ -4,9 +4,9 @@
 | Story Number| Story                                                                                                                | Story Points | Risk Level|
 |--------------| -------------------------------------------------------------------------------------------------------------------- | ------------ | -------- |
 |1| Player --  add new QR codes.                                                                                       | 1            | M   |
-| Player --  see my current QR codes.                                                                                | 1            | M   |
-| Player --  delete my QR codes.                                                                                     | 1            | M   |
-| Player --  sort my QR codes by score.                                                                              | 1            | L     |
+|2| Player --  see my current QR codes.                                                                                | 1            | M   |
+|3| Player --  delete my QR codes.                                                                                     | 1            | M   |
+|4| Player --  sort my QR codes by score.                                                                              | 1            | L     |
 | Player --  see my total score.                                                                                     | 1            | M  |
 | Player --  see total QR codes I scanned.                                                                           | 1            | L      |
 | Player --  see other players’ profiles.                                                                            | 3            | L        |
