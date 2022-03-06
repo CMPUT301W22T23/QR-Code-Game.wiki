@@ -1,7 +1,7 @@
 # This is the project backlog!
  
 
-| Story                                                                                                                | Story Points | Priority |
+| Story                                                                                                                | Story Points | Risk Level|
 | -------------------------------------------------------------------------------------------------------------------- | ------------ | -------- |
 | Player --  add new QR codes.                                                                                       | 1            | M   |
 | Player --  see my current QR codes.                                                                                | 1            | M   |
