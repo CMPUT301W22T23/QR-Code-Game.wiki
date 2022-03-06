@@ -29,3 +29,14 @@
 * Discussed how to generate a QR code, and how to access location, and use external maps.
 ## Tasks
 * Everyone refines their assigned tasks from the week prior to be mostly completed by next week
+
+# March 3, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Went the first functioning app design and conducted rudimentary tests on general features.
+* Reviewed all the merges to the main branch.
+* Went over TA feedback for prior part 1 assignment.
+## Tasks
+* Moxil will address TA feedback.
+* Everyone will add what they worked on to the UML diagram for half-way checkpoint.
+* Everyone will add proper comments and Javadocs to the code they worked on.
