@@ -20,3 +20,12 @@
 * Moxil assigned QR Code to score algorithm, user sign up, user QR code view.
 * Harsh and Smit assigned admin functionality.
 * Siva and Malhar assigned map functionality.
+
+# Feb 24, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Went over everybody's progress during the week.
+* Reviewed all the merges to the main branch.
+* Discussed how to generate a QR code, and how to access location, and use external maps.
+## Tasks
+* Everyone refines their assigned tasks from the week prior to be mostly completed by next week
