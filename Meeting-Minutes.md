@@ -4,7 +4,7 @@
 * Discussed framework of classes, including controllers, helpers, and objects.
 * Rough sketching of app UI and user stories.
 ## Tasks
-* Moxil assigned the role of tracking progress in meetings
+* Moxil assigned the role of tracking progress in meetings.
 * Smit assigned to make the backlog for part 1 assignment.
 * Shaishav, Malhar, and Sivachow assigned storyboarding for part 1 assignment.
 * Moxil and Harsh assigned to make CRC cards for part 1 assignment.
@@ -18,7 +18,7 @@
 ## Tasks
 * Shaishav assigned location, main page, and camera.
 * Moxil assigned QR Code to score algorithm, user sign up, user QR code view.
-* Harsh and Smit assigned admin functionality.
+* Harsh and Smit assigned admin functionality (User stories: 26, 27, 28).
 * Siva and Malhar assigned map functionality.
 
 # Feb 24, 2022 (6:00 PM) on Google Meet
