@@ -1,4 +1,4 @@
-# Feb 10, 2022 (6:00 PM) on Google Meet
+# Feb 12, 2022 (6:00 PM) on Google Meet
 
 ## Discussion
 * Discussed framework of classes, including controllers, helpers, and objects.
@@ -9,7 +9,7 @@
 * Shaishav, Malhar, and Sivachow assigned storyboarding for part 1 assignment.
 * Moxil and Harsh assigned to make CRC cards for part 1 assignment.
 
-# Feb 17, 2022 (6:00 PM) on Google Meet
+# Feb 19, 2022 (6:00 PM) on Google Meet
 
 ## Discussion
 * Created file structure of app on android studio as a group.
@@ -21,7 +21,7 @@
 * Harsh and Smit assigned admin functionality (User stories: 26, 27, 28).
 * Siva and Malhar assigned map functionality.
 
-# Feb 24, 2022 (6:00 PM) on Google Meet
+# Feb 26, 2022 (6:00 PM) on Google Meet
 
 ## Discussion
 * Went over everybody's progress during the week.
@@ -30,7 +30,7 @@
 ## Tasks
 * Everyone refines their assigned tasks from the week prior to be mostly completed by next week
 
-# March 3, 2022 (6:00 PM) on Google Meet
+# March 5, 2022 (6:00 PM) on Google Meet
 
 ## Discussion
 * Went the first functioning app design and conducted rudimentary tests on general features.
