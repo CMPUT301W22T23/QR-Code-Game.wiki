@@ -16,10 +16,10 @@
 * Shaishav and Malhar discussed location technicals.
 * Collectively agreed on firebase collection/document/field structure for storing user data.
 ## Tasks
-* Shaishav assigned location, main page, and camera.
-* Moxil assigned QR Code to score algorithm, user sign up, user QR code view.
+* Shaishav assigned location, main page, QR Code, and camera (User stories: 1-7, 18-25), 
+* Moxil assigned QR Code to score algorithm, user sign up, user QR code view (User stories: 4-5, 10-16, 20-22).
 * Harsh and Smit assigned admin functionality (User stories: 26, 27, 28).
-* Siva and Malhar assigned map functionality.
+* Siva and Malhar assigned map functionality and QR Code (User stories: 1-14, 18-25).
 
 # Feb 26, 2022 (6:00 PM) on Google Meet
 
@@ -29,6 +29,10 @@
 * Discussed how to generate a QR code, and how to access location, and use external maps.
 ## Tasks
 * Everyone refines their assigned tasks from the week prior to be mostly completed by next week
+* Shaishav continued to work on location, main page, QR Code, and camera (User stories: 1-7, 18-25), 
+* Moxil continued to work on QR Code to score algorithm, user sign up, user QR code view (User stories: 4-5, 10-16, 20-22).
+* Harsh and Smit continued to work on admin functionality (User stories: 26, 27, 28).
+* Siva and Malhar continued to work on map functionality and QR Code (User stories: 1-14, 18-25).
 
 # March 5, 2022 (6:00 PM) on Google Meet
 
