@@ -45,3 +45,12 @@
 * Everyone will add what they worked on to the UML diagram for half-way checkpoint.
 * Everyone will add proper comments and Javadocs to the code they worked on.
 * Test cases will be addressed in the next meeting.
+
+# March 12, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Went over test cases logistics and how to make them. 
+* Added Javadocs on Model classes as a group
+* Debriefed on new UML, backlog, storyboard, and CRC card update
+## Tasks
+* Test cases as a group
