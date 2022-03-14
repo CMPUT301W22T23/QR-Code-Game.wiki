@@ -1,7 +1,7 @@
 # This is the project backlog!
  
 
-| Story Number| Story                                                                                                                | Story Points | Risk Level| Half-way Checkpoint Release Inclusion |
+| Story Number| Story                                                                                                                | Story Points | Risk Level| Half-way Checkpoint Release Inclusion and Completion |
 | - | -------------------------------------------------------------------------------------------------------------------- | ------------ | -------- | ---- |
 |1| Player --  add new QR codes.                                                                                       | 1            | M   | Yes |
 |2| Player --  see my current QR codes.                                                                                | 1            | M   | Yes |
