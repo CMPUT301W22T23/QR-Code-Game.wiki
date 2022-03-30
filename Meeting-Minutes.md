@@ -68,6 +68,7 @@
 ## Discussion
 * Went over the TA feedback for part 3 of the assignment.
 * Moxil and Shaishav will the run game on their android phone since they have android phones and look for any potential bugs.
-* Testing will be completed in the next 2 weeks.
+* Testing will be completed in the next week.
+* Codebase will be looked over for consistency.
 ## Tasks
 * Fix any bugs in the code and continue to work on testing
