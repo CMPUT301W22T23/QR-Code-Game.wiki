@@ -39,7 +39,7 @@
 ## Discussion
 * Went the first functioning app design and conducted rudimentary tests on general features.
 * Reviewed all the merges to the main branch.
-* Went over TA feedback for prior part 1 assignment.
+* Went over TA feedback for prior part 2 assignment.
 ## Tasks
 * Moxil will address TA feedback.
 * Everyone will add what they worked on to the UML diagram for half-way checkpoint.
@@ -54,3 +54,20 @@
 * Debriefed on new UML, backlog, storyboard, and CRC card update
 ## Tasks
 * Test cases as a group
+
+# March 19, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Moxil and Shaishav will the run game on their android phone since they have android phones and look for any potential bugs.
+* Testing will be completed in the next 2 weeks.
+## Tasks
+* Fix any bugs in the code and continue to work on testing
+
+# March 26, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Went over the TA feedback for part 3 of the assignment.
+* Moxil and Shaishav will the run game on their android phone since they have android phones and look for any potential bugs.
+* Testing will be completed in the next 2 weeks.
+## Tasks
+* Fix any bugs in the code and continue to work on testing
