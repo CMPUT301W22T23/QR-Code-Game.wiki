@@ -72,3 +72,9 @@
 * Codebase will be looked over for consistency.
 ## Tasks
 * Fix any bugs in the code and continue to work on testing
+
+# April 2, 2022 (6:00 PM) on Google Meet
+
+## Discussion
+* Worked on Presentation script.
+## Tasks
