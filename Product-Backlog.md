@@ -1,7 +1,7 @@
 # This is the project backlog!
  
 
-| Story Number| Story                                                                                                                | Story Points | Risk Level| Half-way Checkpoint Release Inclusion and Completion |
+| Story Number| Story                                                                                                                | Story Points | Risk Level| Final Checkpoint Release Inclusion and Completion |
 | - | -------------------------------------------------------------------------------------------------------------------- | ------------ | -------- | ---- |
 |1| Player --  add new QR codes.                                                                                       | 1            | M   | Yes |
 |2| Player --  see my current QR codes.                                                                                | 1            | M   | Yes |
@@ -28,6 +28,6 @@
 |23| Player --  I want an estimate of my ranking for a total sum of scores of QR codes scanned.                         | 2            | L        | Yes |
 |24| Player --  I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.               | 1            | H        | Yes |
 |25| Player --  I want to be able to decline recording geolocation for privacy reasons.                                 | 1            | H        | Yes |
-|26| Owner --  I don’t want to store big images online.                                                                | 1            | M        | No |
-|27| Owner --  I want to be able to remove bad QR codes.                                                                | 1            | M        | No |
-|28| Owner --  I want to be able to remove bad user-profiles codes.                                                                | 1            | M        | No |
+|26| Owner --  I don’t want to store big images online.                                                                | 1            | M        | Yes |
+|27| Owner --  I want to be able to remove bad QR codes.                                                                | 1            | M        | Yes |
+|28| Owner --  I want to be able to remove bad user-profiles codes.                                                                | 1            | M        | Yes |
